@@ -112,6 +112,10 @@ Mas detalle en [docs/formato_excel.md](docs/formato_excel.md).
 - `docs/`: documentacion de uso y empaquetado.
 - `tests/`: pruebas automaticas basicas.
 
+## Licencia
+
+Este proyecto se distribuye bajo licencia MIT. Consulta el archivo `LICENSE`.
+
 ## Que no subir al repositorio
 
 El `.gitignore` excluye archivos generados y datos pesados o privados:
